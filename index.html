@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>崇明十一街的彩虹｜10.03 KR 養生廚房 AI 午後</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --paper:#F4EBDD; --paper-2:#EADCC6; --ink:#2A1D14; --ink-2:#4A3728; --muted:#5E4A3B;
+  --accent:#B9461A; --accent-ink:#fff; --line:rgba(42,29,20,.28); --card:#FBF5EC;
+  --ok:#3D6B3A;
+  --serif:"Noto Serif TC",serif; --sans:"Noto Sans TC",sans-serif; --mono:"DM Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.75 var(--sans);
+  background-image:radial-gradient(rgba(42,29,20,.05) 1px,transparent 1px);background-size:4px 4px}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+/* mudcloth band */
+.bogolan{height:22px;background:
+  repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 14px),
+  repeating-linear-gradient(0deg,transparent 0 9px,var(--ink) 9px 11px,transparent 11px 22px);
+  opacity:.85;-webkit-mask:linear-gradient(90deg,#000 0 6px,transparent 6px 10px) 0 0/16px 100%;mask:linear-gradient(90deg,#000 0 6px,transparent 6px 10px) 0 0/16px 100%}
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:20px;align-items:center;height:56px;overflow-x:auto}
+nav.top b{font:900 15px var(--serif);white-space:nowrap;margin-right:auto}
+nav.top a{white-space:nowrap}
+nav.top a{color:var(--ink-2);text-decoration:none;font-size:14px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{font-family:var(--serif);margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,48px);line-height:1.15;font-weight:900}
+section{scroll-margin-top:56px;padding:96px 0;border-bottom:1px solid var(--line)}
+/* hero */
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:end}
+.date{font:900 clamp(96px,17vw,220px)/.82 var(--serif);letter-spacing:-.04em;color:var(--ink)}
+.date span{color:var(--accent)}
+.hero h1{font-size:clamp(30px,4vw,46px);font-weight:900;line-height:1.2;margin-top:18px}
+.hero p.lead{color:var(--ink-2);max-width:34em;margin:16px 0 0}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font:500 13px var(--mono);color:var(--muted)}
+.photo{margin:0;position:relative}
+.photo img{width:100%;display:block;border-radius:6px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(42,29,20,.45)}
+.photo figcaption{font-size:13px;color:var(--muted);margin-top:10px}
+.drum-btn{margin-top:28px;display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--paper);border:0;border-radius:999px;padding:12px 22px 12px 12px;font:700 16px var(--sans);cursor:pointer;min-height:48px}
+.drum-btn i{width:40px;height:40px;border-radius:50%;background:var(--accent);display:grid;place-items:center;font:900 15px var(--serif);color:var(--accent-ink);font-style:normal}
+.drum-btn:active{transform:scale(.97)}
+body.boom main{animation:boom .38s cubic-bezier(.3,1.6,.5,1)}
+@keyframes boom{0%{transform:translate(0)}20%{transform:translate(-5px,3px)}45%{transform:translate(4px,-3px)}70%{transform:translate(-2px,1px)}100%{transform:none}}
+.boom-word{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;z-index:50;font:900 clamp(120px,24vw,320px) var(--serif);color:var(--accent);opacity:0}
+body.boom .boom-word{animation:pop .7s ease-out}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}25%{opacity:.95;transform:scale(1.05)}100%{opacity:0;transform:scale(1.25)}}
+/* story */
+.story-grid{display:grid;grid-template-columns:320px 1fr;gap:56px;margin-top:40px}
+.story-text p{font-family:var(--serif);font-size:19px;line-height:1.9;margin:0 0 1.1em;max-width:36em}
+.story-text p:first-child::first-letter{font-size:3.4em;float:left;line-height:.9;margin:.06em .12em 0 0;color:var(--accent);font-weight:900}
+.rainbow{height:6px;border-radius:6px;margin:28px 0;max-width:36em;background:linear-gradient(90deg,#d6453d,#e9963a,#e8cf4a,#5aa95a,#3f86c6,#6a5bb8)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:500 14px var(--sans);cursor:pointer;min-height:40px;text-align:left}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.lyric-peek{margin-top:18px;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:8px;font-family:var(--serif);min-height:92px}
+.lyric-peek small{display:block;font:500 12px var(--mono);color:var(--muted);letter-spacing:.1em;margin-bottom:6px}
+/* talk */
+.tabs{display:flex;gap:0;margin-top:40px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{background:none;border:0;padding:16px 22px 14px;font:700 16px var(--sans);color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;min-height:48px}
+.tab .n{font:500 13px var(--mono);margin-right:8px}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.panel{padding-top:36px}
+.panel h3{font-size:clamp(24px,3vw,32px);font-weight:700;max-width:22em}
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.point{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column}
+.point h4{margin:0 0 10px;font:700 18px var(--serif)}
+.point p{margin:0;color:var(--ink-2);font-size:15px;line-height:1.7;flex:1}
+.point ul{margin:8px 0 0;padding-left:1.1em;color:var(--ink-2);font-size:15px}
+.ask-link{margin-top:16px;align-self:flex-start;background:none;border:1px solid var(--ink);color:var(--ink);border-radius:999px;padding:6px 14px;font:500 13px var(--sans);cursor:pointer;min-height:36px}
+.ask-link:hover{background:var(--ink);color:var(--paper)}
+/* lyrics */
+.lyrics-wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
+.lyrics{font-family:var(--serif);font-size:18px;line-height:1.95;white-space:pre-wrap;margin:0}
+.lyrics .tag{display:block;font:500 12px var(--mono);letter-spacing:.14em;color:var(--accent);margin-top:22px}
+/* suno */
+.suno{background:#22170F;color:#F7EFE3;border:0}
+.suno h2,.suno h3{color:#FFFFFF}
+.suno p{color:#E6D6C2!important}
+.suno .eyebrow{color:#FFB48A}
+.suno-drum{background:#2B1408;border-bottom:1px solid rgba(255,248,238,.18)}
+.suno-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.box{border:1px solid rgba(255,248,238,.28);border-radius:10px;padding:22px;background:rgba(255,248,238,.06);position:relative}
+.box.span{grid-column:1/-1}
+.box h3{font:700 17px var(--sans);display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.box pre{margin:0;white-space:pre-wrap;font:400 15px/1.8 var(--mono);color:#FFF8EE;max-height:520px;overflow:auto}
+.copy{background:#FFFFFF;color:#1A110A;border:0;border-radius:999px;padding:6px 14px;font:700 13px var(--sans);cursor:pointer;min-height:34px;flex-shrink:0}
+.copy.done{background:#8DBB86}
+.kv dd,.inst b{color:#FFF8EE}
+.kv{display:grid;grid-template-columns:120px 1fr;gap:8px 16px;font-size:15px}
+.kv dt{color:#F2B48F;font:500 13px var(--mono);padding-top:3px}
+.kv dd{margin:0}
+.inst{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.inst div{border-top:1px solid rgba(244,235,221,.18);padding-top:10px;font-size:15px}
+.inst b{display:block;font-family:var(--serif)}
+.inst span{color:#E0CDB7;font-size:13px}
+/* Q&A */
+.qa-grid{display:grid;grid-template-columns:400px 1fr;gap:48px;margin-top:40px;align-items:start}
+form.ask{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;position:sticky;top:76px}
+label{display:block;font:700 14px var(--sans);margin:0 0 6px}
+input,select,textarea{width:100%;font:400 16px var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:16px}
+textarea{min-height:120px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#7A6553}
+input,select,textarea{background:#FFFDF9;border-color:rgba(42,29,20,.35)}
+.field-err{color:var(--accent);font-size:13px;margin:-10px 0 14px;display:none}
+.submit{width:100%;background:var(--accent);color:var(--accent-ink);border:0;border-radius:999px;padding:13px;font:700 16px var(--sans);cursor:pointer;min-height:48px}
+.note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.qa-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.qa-tools .grow{margin-left:auto;display:flex;gap:8px}
+.mini{background:none;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:6px 12px;font:500 13px var(--sans);cursor:pointer;min-height:36px}
+.q{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:56px 1fr;gap:16px}
+.vote{border:1px solid var(--line);background:var(--card);border-radius:10px;cursor:pointer;color:var(--ink);font:700 15px var(--mono);height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.vote[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.vote small{font-size:10px;font-weight:400}
+.q p{margin:4px 0 0;font-size:17px}
+.q .qm{font:500 12px var(--mono);color:var(--muted)}
+.q .qm em{font-style:normal;color:var(--accent);margin-right:8px}
+.empty{padding:40px;border:1px dashed var(--line);border-radius:12px;text-align:center;color:var(--muted)}
+footer{padding:48px 0 64px;color:var(--muted);font-size:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:900px){
+  .hero-grid,.story-grid,.lyrics-wrap,.suno-grid,.qa-grid{grid-template-columns:1fr}
+  .points{grid-template-columns:1fr}
+  form.ask{position:static}
+  section{padding:72px 0}
+}
+/* 作品、下載、歌曲播放器、頁尾資訊（2026-10-04 補） */
+.works-grid{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:start;margin-top:36px}
+.work-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.work-card video{width:100%;aspect-ratio:404/720;background:#000;border-radius:8px;display:block}
+.work-card img{width:100%;height:auto;border-radius:8px;display:block}
+.work-card h3{font:700 17px/1.6 var(--sans);margin:14px 0 4px}
+.work-card p{margin:0;color:var(--muted);font-size:15px}
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+.dl-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.dl-card .type{font:500 12px var(--mono);letter-spacing:.14em;color:var(--accent)}
+.dl-card h3{margin:0;font:700 19px/1.5 var(--serif)}
+.dl-card p{margin:0;color:var(--muted);font-size:15px}
+.dl-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.btn-dl{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:9px 18px;font:700 14px/22px var(--sans);min-height:40px}
+.btn-dl.ghost{background:transparent;color:var(--accent)}
+.song-player{margin-top:26px;background:#22170F;border-radius:12px;padding:16px;max-width:780px}
+.song-player .cap{color:#FFB48A;font:500 13px var(--mono);letter-spacing:.08em;margin:0 0 10px}
+.song-player iframe{width:100%;height:240px;border:0;border-radius:8px;background:#0e0804;display:block}
+.song-player a{display:inline-block;margin-top:12px;color:#fff;font-weight:700}
+.credits{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-size:15px;line-height:2}
+.credits p{margin:0 0 6px;color:var(--ink-2)}
+.credits ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 22px}
+@media (max-width:900px){.works-grid,.dl-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="boom-word" aria-hidden="true">砰！</div>
+<nav class="top" aria-label="頁面導覽"><div class="wrap">
+  <b>崇明十一街的彩虹</b>
+  <a href="#story">故事</a><a href="#talk">演講重點</a><a href="#lyrics">歌詞</a><a href="#suno-drum">Suno 非洲鼓版</a><a href="#suno">Suno 慢搖版</a><a href="#works">當天作品</a><a href="#files">講義簡報</a><a href="#qa">提問牆</a>
+</div></nav>
+<div class="bogolan" aria-hidden="true"></div>
+<main>
+
+<header class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">AI 工作坊 · 台南市東區崇明十一街</div>
+    <div class="date" aria-label="10 月 3 日">10<span>.</span>03</div>
+    <h1>一個風和日麗的午後，<br>我們在 KR 養生廚房，一起玩 AI。</h1>
+    <p class="lead">約三十位來自各行各業的朋友——教授、工程師、老師、正在找方向的人——吹著冷氣、喝著茶，學著用「說話」讓 AI 幫我們整理世界。這一頁，是那個下午的故事、重點、歌，還有你想問的問題。</p>
+    <div class="meta-row"><span>KR 養生廚房</span><span>12 分鐘演講</span><span>約 30 位學員</span></div>
+    <button class="drum-btn" id="drum" type="button"><i>砰</i>想睡了嗎？敲一下非洲鼓</button>
+  </div>
+  <figure class="photo">
+    <img src="group_formal.webp" alt="10 月 3 日在 KR 養生廚房的大合照，男士西裝領帶、女士晚禮服，大家笑著比 YA" id="heroPhoto">
+    <figcaption>10.03 盛裝大合照 · 一起學習，不分年紀、不分資歷</figcaption>
+  </figure>
+</div></header>
+
+<section id="story"><div class="wrap">
+  <div class="eyebrow">01 · 故事</div>
+  <h2>沒下雨的天空，也出現了彩虹。</h2>
+  <div class="story-grid">
+    <div>
+      <p style="margin:0;color:var(--ink-2)">點一下現場蒐集到的元素，看看它被寫進了哪一句歌詞。</p>
+      <div class="chips" id="chips" role="group" aria-label="現場元素"></div>
+      <div class="lyric-peek" id="peek" aria-live="polite"><small>對應歌詞</small>選一個元素看看 →</div>
+    </div>
+    <div class="story-text">
+      <p>十月三號，一個風和日麗的下午。台南市東區崇明十一街的 KR 養生廚房裡，冷氣涼涼的，桌上一杯杯茶冒著熱氣。三十個人從各自的生活裡走進來：有人教了一輩子書，有人寫了一輩子程式，也有人正站在人生的轉角。</p>
+      <p>今天沒有誰是老師、誰是學生。我們只學一件事——AI 聽得懂人話。不用背程式語法，打開錄音、正常說話就好；就算講得囉嗦、抱怨、跑題，它也會替你把重點撈出來。</p>
+      <div class="rainbow" aria-hidden="true"></div>
+      <p>下午兩三點，眼皮開始打架。就在大家快睡著的那一秒，非洲鼓「砰」的一聲，把整間教室敲醒。有人笑出聲，有人抬頭，順便發現了現場三顆閃閃發亮的禿頭——像三盞燈，把靈感照得更亮。</p>
+      <p>我們一起創作、一起玩、一起為未來做準備。在這個有點混沌的世界裡，學著用 AI 把思緒整理好。走出門的時候，天空沒下雨，卻好像掛著一道彩虹。</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="talk"><div class="wrap">
+  <div class="eyebrow">02 · 12 分鐘演講重點</div>
+  <h2>三個想法，帶回家。</h2>
+  <div class="tabs" role="tablist" aria-label="演講重點">
+    <button class="tab" role="tab" aria-selected="true" aria-controls="p1" id="t1"><span class="n">01</span>語音勝於打字</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1"><span class="n">02</span>現場工作坊實作</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1"><span class="n">03</span>100% 的完美聽眾</button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+    <h3>AI 的核心邏輯：說話，就是最好的輸入方式。</h3>
+    <div class="points">
+      <div class="point"><h4>自然語言即程式碼</h4><p>AI 底層是大語言模型（LLM），以人類語言為基礎。不需要特別學程式語言，只要正常說話表達即可。</p><button class="ask-link" data-topic="語音勝於打字">對這點發問</button></div>
+      <div class="point"><h4>說話是最好的素材</h4><p>錄音能順暢捕捉思緒與靈感；即使夾雜廢話、抱怨或跑題，AI 也能過濾贅語、提煉重點。</p><button class="ask-link" data-topic="語音勝於打字">對這點發問</button></div>
+      <div class="point"><h4>使用優先順序</h4><p>首選是語音說話，其次才是打字。唯一的困擾：身邊的人可能覺得你在跟電腦講話。</p><button class="ask-link" data-topic="語音勝於打字">對這點發問</button></div>
+    </div>
+  </div>
+  <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+    <h3>台南 KR 養生廚房，約 30 位不同領域的學員一起動手做。</h3>
+    <div class="points">
+      <div class="point"><h4>互動式網頁</h4><p>記錄學員提問與時間點，課後可整理成 Podcast 或影片複習——就是你現在看到的這一頁。</p><button class="ask-link" data-topic="現場工作坊實作">對這點發問</button></div>
+      <div class="point"><h4>音樂創作</h4><p>把風和日麗的學習氛圍寫成歌，融合非洲鼓、曼丁樂器與流行音樂。往下捲就能看到歌詞。</p><button class="ask-link" data-topic="現場工作坊實作">對這點發問</button></div>
+      <div class="point"><h4>議題討論</h4><ul><li>提示詞怎麼溝通</li><li>AI 幻覺</li><li>法律層面的應用</li><li>工作會不會被取代</li></ul><p style="margin-top:8px">工具推薦：NotebookLM，消化語音檔、快速產出作品的好幫手。</p><button class="ask-link" data-topic="現場工作坊實作">對這點發問</button></div>
+    </div>
+  </div>
+  <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <h3>AI 是 100% 的完美聽眾，對話會變成你的資產。</h3>
+    <div class="points">
+      <div class="point"><h4>現實裡沒有 100% 的好聽眾</h4><p>人類聽眾受限於時間、耐心與知識範疇，很難隨時、無偏見地聽完所有話題。</p><button class="ask-link" data-topic="完美聽眾與個人資產">對這點發問</button></div>
+      <div class="point"><h4>AI 的完美聽眾特性</h4><p>24 小時在線、包容所有話題、耐心接受修正，陪你透過對話整理混亂的思緒與人生計畫。</p><button class="ask-link" data-topic="完美聽眾與個人資產">對這點發問</button></div>
+      <div class="point"><h4>轉化為個人資產</h4><p>持續提供對話素材，AI 能把它變成企劃書、漫畫、網站、APP、個人傳記，甚至傳承經驗與邏輯的「AI 分身」。</p><button class="ask-link" data-topic="完美聽眾與個人資產">對這點發問</button></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="lyrics"><div class="wrap">
+  <div class="eyebrow">03 · 主題曲</div>
+  <h2>《崇明十一街的彩虹》</h2>
+  <p style="color:var(--ink-2);max-width:40em">台式搖滾 × 抒情慢搖 × 手風琴，中間一段飆高的吉他 solo。現場蒐集的十五個元素，全部寫進來了。這是當天的第二次創作；第一次創作的非洲鼓版，指令在下方 Suno 專區。</p>
+    <div class="song-player">
+    <div class="cap">聽這首歌 · Suno 〈開心的午後〉（台式搖滾 × 抒情慢搖版）</div>
+    <iframe src="https://suno.com/embed/2e37d730-ac44-44c0-b9cd-43a97faf8f11" title="Suno 〈開心的午後〉（台式搖滾 × 抒情慢搖版）" loading="lazy" allow="autoplay; clipboard-write"></iframe>
+    <a href="https://suno.com/s/uWDgTH5bIoLqCcJf" target="_blank" rel="noopener">在 Suno 開啟收聽 →</a>
+  </div>
+  <div class="lyrics-wrap" id="lyricsBox"></div>
+</div></section>
+
+<section id="suno-drum" class="suno suno-drum"><div class="wrap">
+  <div class="eyebrow">04-A · Suno 專用區 · 第一次創作</div>
+  <h2>第一首《砰！崇明十一街》<br>非洲鼓 × 曼丁 × 流行</h2>
+  <p style="color:#CDB9A3;max-width:42em">當天的第一次創作：用非洲鼓的曼丁節奏，加上流行樂，把風和日麗的學習午後唱出來。在 Suno 選「Custom」模式，四個欄位分別複製貼上即可。</p>
+  <div class="song-player">
+    <div class="cap">聽這首歌 · Suno 〈開心的午後〉（非洲鼓 × 曼丁 × 流行版）</div>
+    <iframe src="https://suno.com/embed/71f1af48-7411-498b-9dcb-9692468c4c98" title="Suno 〈開心的午後〉（非洲鼓 × 曼丁 × 流行版）" loading="lazy" allow="autoplay; clipboard-write"></iframe>
+    <a href="https://suno.com/s/5Zd2V1idOU3pi5m0" target="_blank" rel="noopener">在 Suno 開啟收聽 →</a>
+  </div>
+  <div class="suno-grid">
+    <div class="box">
+      <h3>歌名 Title <button class="copy" data-copy="dTitle">複製</button></h3>
+      <pre id="dTitle">砰！崇明十一街 (Boom! Chongming 11th Street)</pre>
+    </div>
+    <div class="box">
+      <h3>排除風格 Exclude Styles <button class="copy" data-copy="dEx">複製</button></h3>
+      <pre id="dEx">heavy metal, sad ballad, slow tempo, trap, dubstep, auto-tune, Cantonese, opera</pre>
+    </div>
+    <div class="box span">
+      <h3>風格提示詞 Style of Music <button class="copy" data-copy="dStyle">複製</button></h3>
+      <pre id="dStyle">Afro-pop, Mandingue (Manding) groove fused with modern Mandarin pop, djembe lead rhythm with sharp slap accents, dundun bass drums, kora arpeggios, balafon melodies, shekere shakers, talking drum fills, warm bass, bright clean electric guitar, hand claps, joyful upbeat Mandarin Chinese male and female vocals, call-and-response group chants, sunny afternoon feel, one huge djembe "boom" hit that drops into the chorus, 108 BPM, 12/8 Manding swing in verses, straight 4/4 pop in chorus</pre>
+    </div>
+    <div class="box">
+      <h3>音樂節奏 Rhythm</h3>
+      <dl class="kv">
+        <dt>BPM</dt><dd>108（輕快、可以跟著拍手）</dd>
+        <dt>拍感</dt><dd>主歌：曼丁 12/8 搖擺；副歌：流行 4/4 直拍</dd>
+        <dt>鼓型</dt><dd>非洲鼓打主節奏，低音鼓組穩住低頻；Pre-Chorus 收空，一聲非洲鼓「砰！」把大家敲醒，接進副歌</dd>
+        <dt>亮點</dt><dd>Drum Break：非洲鼓 + 說話鼓的對話段落，全場拍手呼應</dd>
+        <dt>結構</dt><dd>Intro · V1 · Pre · Chorus · V2 · Pre · Chorus · Drum Break · Bridge · Final Chorus · Outro</dd>
+        <dt>人聲</dt><dd>標準國語，男女對唱，副歌加入一呼一應的大合唱</dd>
+      </dl>
+    </div>
+    <div class="box">
+      <h3>所需樂器 Instruments</h3>
+      <div class="inst">
+        <div><b>非洲鼓 Djembe</b><span>主節奏，還有「砰」的那一下</span></div>
+        <div><b>低音鼓組 Dundun</b><span>三顆低音鼓撐住曼丁律動</span></div>
+        <div><b>可拉琴 Kora</b><span>前奏與主歌的分解琶音</span></div>
+        <div><b>非洲木琴 Balafon</b><span>副歌的明亮旋律</span></div>
+        <div><b>葫蘆沙鈴 Shekere</b><span>貫穿全曲的沙沙律動</span></div>
+        <div><b>說話鼓 Talking Drum</b><span>過門與 Drum Break 對話</span></div>
+        <div><b>電貝斯 + 電吉他</b><span>流行樂的骨架</span></div>
+        <div><b>拍手 + 大合唱</b><span>一呼一應，全場一起來</span></div>
+      </div>
+    </div>
+    <div class="box span">
+      <h3>歌詞 Lyrics（含 Suno 段落標籤） <button class="copy" data-copy="dLyrics">複製</button></h3>
+      <pre id="dLyrics">[Intro: djembe groove, kora arpeggio, shekere, hand claps]
+（咚咚 噠 咚咚噠——）
+
+[Verse 1]
+十月三號 風和日麗的下午
+台南東區 崇明十一街
+KR 養生廚房 門一開
+一群好朋友 笑著走進來
+
+吹著冷氣 喝著茶
+教授 工程師 老師 一起坐下
+不分年紀 不分資歷
+今天大家 都是同學
+
+[Pre-Chorus]
+太陽暖暖 眼皮重重
+頭一點一點 快要做夢——
+[Big djembe hit]
+砰！
+
+[Chorus: straight 4/4 pop, full band, group vocals]
+一起玩 AI（玩 AI！）
+跟好朋友 一起創作
+說出你的話 它就聽得懂
+混沌的世界 用 AI 整理清楚
+一起為未來 做準備
+開心的午後 沒下雨也有彩虹
+
+[Verse 2: 12/8 Manding swing]
+說話就是程式 不用背語法
+廢話抱怨跑題 它都聽得下
+認識 AI 更多的可能
+課程有趣 好玩又輕鬆
+
+抬頭看見 三個禿頭
+亮晶晶 像三顆小太陽
+各行各業 好朋友
+滿屋子 都是創作的元素
+
+[Pre-Chorus]
+茶喝一半 又想睡覺
+誰在打呼？鼓手笑一笑——
+[Big djembe hit]
+砰！
+
+[Chorus: straight 4/4 pop, full band, group vocals]
+一起玩 AI（玩 AI！）
+跟好朋友 一起創作
+說出你的話 它就聽得懂
+混沌的世界 用 AI 整理清楚
+一起為未來 做準備
+開心的午後 沒下雨也有彩虹
+
+[Drum Break: djembe and talking drum call-and-response, hand claps]
+（咚 噠 咚咚噠——拍手！）
+學 AI！（學 AI！）
+不分年紀！（不分年紀！）
+互相學習！（互相學習！）
+
+[Bridge: kora and voices, softer]
+天空沒有下雨
+彩虹卻掛在那裡
+就像這個下午
+我們在一起
+
+[Final Chorus: key up, everyone sings, balafon melody]
+一起玩 AI（玩 AI！）
+跟好朋友 一起創作
+說出你的話 它就聽得懂
+混沌的世界 用 AI 整理清楚
+一起為未來 做準備
+崇明十一街的天空 掛著彩虹
+
+[Outro: djembe solo fades, one last boom]
+十月三號 開心的午後
+砰！</pre>
+    </div>
+  </div>
+</div></section>
+
+<section id="suno" class="suno"><div class="wrap">
+  <div class="eyebrow">04-B · Suno 專用區 · 第二次創作</div>
+  <h2>第二首《崇明十一街的彩虹》<br>台式搖滾 × 抒情慢搖</h2>
+  <p style="color:#CDB9A3;max-width:42em">在 Suno 選「Custom」模式：歌名貼進 Title、風格提示詞貼進 Style of Music、歌詞貼進 Lyrics。排除風格可貼進 Exclude Styles。</p>
+  <div class="suno-grid">
+    <div class="box">
+      <h3>歌名 Title <button class="copy" data-copy="sTitle">複製</button></h3>
+      <pre id="sTitle">崇明十一街的彩虹 (Rainbow on Chongming 11th Street)</pre>
+    </div>
+    <div class="box">
+      <h3>排除風格 Exclude Styles <button class="copy" data-copy="sEx">複製</button></h3>
+      <pre id="sEx">EDM, trap, hip hop, rap, Afrobeat, fast tempo, dance pop, auto-tune, Cantonese</pre>
+    </div>
+    <div class="box span">
+      <h3>風格提示詞 Style of Music <button class="copy" data-copy="sStyle">複製</button></h3>
+      <pre id="sStyle">Taiwanese rock ballad, slow rock, heartfelt Mandarin Chinese male vocals with a warm husky tone, accordion lead melodies, clean electric guitar arpeggios, long emphasized soaring overdriven electric guitar solo with emotional bends, Hammond organ, acoustic guitar strums, warm bass, steady slow rock drums, one big drum hit before the chorus, nostalgic 1990s Taiwan rock vibe, sing-along gang vocals in final chorus, key change, 70 BPM, 12/8 slow rock feel</pre>
+    </div>
+    <div class="box">
+      <h3>音樂節奏 Rhythm</h3>
+      <dl class="kv">
+        <dt>BPM</dt><dd>70（抒情慢搖，可以跟著輕輕搖擺）</dd>
+        <dt>拍感</dt><dd>12/8 慢搖，每拍三連音的台式搖滾律動</dd>
+        <dt>鼓型</dt><dd>爵士鼓穩穩打底；Pre-Chorus 收住，一聲大鼓「砰！」接進副歌</dd>
+        <dt>亮點</dt><dd>第二次副歌後一段 8 小節破音電吉他 solo，越飆越高</dd>
+        <dt>結構</dt><dd>Intro · V1 · Pre · Chorus · V2 · Pre · Chorus · Guitar Solo · Bridge · Final Chorus（升 Key）· Outro</dd>
+        <dt>人聲</dt><dd>標準國語，溫暖略帶沙啞的男聲，最後副歌加入大合唱</dd>
+      </dl>
+    </div>
+    <div class="box">
+      <h3>所需樂器 Instruments</h3>
+      <div class="inst">
+        <div><b>手風琴 Accordion</b><span>前奏、Bridge 與尾奏的主旋律</span></div>
+        <div><b>破音電吉他 Lead Guitar</b><span>重點段落：飆高的吉他 solo</span></div>
+        <div><b>清音電吉他</b><span>主歌的分解和弦</span></div>
+        <div><b>木吉他 Acoustic</b><span>副歌刷弦，溫暖厚度</span></div>
+        <div><b>Hammond 風琴</b><span>台式搖滾的懷舊鋪底</span></div>
+        <div><b>電貝斯 Bass</b><span>穩穩撐住慢搖律動</span></div>
+        <div><b>爵士鼓 Drums</b><span>慢搖節奏 + 「砰」的那一下</span></div>
+        <div><b>大合唱 Gang Vocals</b><span>最後副歌，大家一起唱</span></div>
+      </div>
+    </div>
+    <div class="box span">
+      <h3>歌詞 Lyrics（含 Suno 段落標籤） <button class="copy" data-copy="sLyrics">複製</button></h3>
+      <pre id="sLyrics"></pre>
+    </div>
+  </div>
+</div></section>
+
+<section id="works"><div class="wrap">
+  <div class="eyebrow">05 · 當天作品</div>
+  <h2>影片與圖解</h2>
+  <p style="color:var(--ink-2);max-width:40em">當天的演講內容，整理成一支影片和一張圖解。</p>
+  <div class="works-grid">
+    <div class="work-card">
+      <video controls preload="metadata" playsinline src="works-video.mp4"></video>
+      <h3>大語言模型如何梳理混亂的口語思緒</h3>
+      <p>影片 · 約 1 分 14 秒</p>
+    </div>
+    <div class="work-card">
+      <a href="works-image.webp" target="_blank" rel="noopener"><img src="works-image.webp" alt="用口語驅動 AI 創作（圖解）" loading="lazy"></a>
+      <h3>用口語驅動 AI 創作</h3>
+      <p>圖解 · 點圖看大圖</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="files"><div class="wrap">
+  <div class="eyebrow">06 · 講義與簡報</div>
+  <h2>帶回家的資料</h2>
+  <div class="dl-grid">
+    <div class="dl-card">
+      <span class="type">PDF · 13 頁</span>
+      <h3>語音鍊金術：用「說話」駕馭 AI 的最強武器</h3>
+      <p>檔案大小約 23 MB</p>
+      <div class="dl-actions"><a class="btn-dl" href="handout-voice-alchemy.pdf" target="_blank" rel="noopener">線上開啟</a><a class="btn-dl ghost" href="handout-voice-alchemy.pdf" download>下載 PDF</a></div>
+    </div>
+    <div class="dl-card">
+      <span class="type">簡報 · PPTX · 14 張</span>
+      <h3>情緒與緣分的底層邏輯</h3>
+      <p>檔案大小約 24 MB</p>
+      <div class="dl-actions"><a class="btn-dl" href="slides-emotion-and-fate.pptx" download>下載簡報</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="qa"><div class="wrap">
+  <div class="eyebrow">07 · 提問牆</div>
+  <h2>你想問什麼？寫下來。</h2>
+  <div class="qa-grid">
+    <form class="ask" id="askForm" novalidate>
+      <label for="qName">你的稱呼（可不填）</label>
+      <input id="qName" maxlength="20" placeholder="例如：阿明老師">
+      <label for="qTopic">關於哪個主題</label>
+      <select id="qTopic">
+        <option>語音勝於打字</option><option>現場工作坊實作</option><option>完美聽眾與個人資產</option>
+        <option>提示詞溝通</option><option>AI 幻覺</option><option>法律層面</option><option>工作被 AI 取代</option>
+        <option>NotebookLM 使用</option><option>主題曲 / Suno</option><option>其他</option>
+      </select>
+      <label for="qText">你的問題</label>
+      <textarea id="qText" maxlength="500" required aria-describedby="qErr" placeholder="例如：錄音檔要怎麼丟進 NotebookLM 才會整理得最好？"></textarea>
+      <div class="field-err" id="qErr" role="alert">請寫下至少 5 個字的問題。</div>
+      <button class="submit" type="submit">送出問題</button>
+      <p class="note">問題會連同送出時間一起記錄，課後整理成 Podcast 或影片時使用。</p>
+    </form>
+    <div>
+      <div class="qa-tools">
+        <span id="qCount" style="font:500 13px var(--mono);color:var(--muted)">0 個問題</span>
+        <div class="grow">
+          <button class="mini" id="sortBtn" type="button">排序：最新</button>
+          <button class="mini" id="exportBtn" type="button">匯出問題清單</button>
+        </div>
+      </div>
+      <div id="qList" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+</main>
+<div class="bogolan" aria-hidden="true"></div>
+<footer><div class="wrap">10.03 · 台南市東區崇明十一街 KR 養生廚房 · AI 午後工作坊
+  <div class="credits">
+    <p>本網頁由 TAVAAI 現場製作 ・ <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">TAVA AI（www.tava-ai.com）</a></p>
+    <ul>
+      <li><a href="https://event.bymyway.com/tainan-shangquan/" target="_blank" rel="noopener">大台南策展中心</a></li>
+      <li><a href="https://event.bymyway.com/bigtree/" target="_blank" rel="noopener">大樹小講</a></li>
+      <li><a href="https://event.bymyway.com/seabiscuit20/" target="_blank" rel="noopener">海餅乾 20 週年慶</a></li>
+    </ul>
+    <p style="margin-top:14px">大樹教練・大樹教育 官方帳號</p>
+    <ul>
+      <li><a href="https://lin.ee/o5pODV8" target="_blank" rel="noopener">官方 LINE</a></li>
+      <li><a href="https://www.facebook.com/252699914868764" target="_blank" rel="noopener">Facebook 粉專「大樹教練」</a></li>
+    </ul>
+  </div>
+</div></footer>
+
+<script>
+/* ---------- lyrics ---------- */
+const LYRICS = `[Intro: accordion melody, clean electric guitar arpeggio, slow rock ballad]
+（手風琴緩緩拉開 吉他輕輕撥）
+
+[Verse 1]
+十月三號 風和日麗的下午
+台南東區 崇明十一街的路
+KR 養生廚房 推開那扇門
+一群好朋友 笑著來相逢
+
+吹著冷氣 一杯茶慢慢喝
+教授 工程師 老師坐同一桌
+不分年紀 也不分資歷
+這個午後 我們都是學生
+
+[Pre-Chorus]
+陽光斜斜照 眼皮慢慢重
+頭越點越低 夢就要靠岸
+忽然非洲鼓 「砰」的一聲——
+把我們 全部敲醒
+
+[Chorus]
+喔～ 一起來學 AI
+跟好友一起創作 一起開懷
+在這混沌的世界 用 AI 把心整理
+為了未來 我們一起準備
+開心的午後 有你在身邊
+沒下雨的天空 也掛著彩虹
+
+[Verse 2]
+說話就是程式 不用背語法
+囉嗦抱怨跑題 它都聽進去了
+認識 AI 更多的可能
+像一扇窗 慢慢打開
+
+抬頭一看 三顆禿頭閃閃亮
+像三盞燈 照亮整間教室
+有趣又好玩 笑聲沒停過
+滿桌創作的元素 在發光
+
+[Pre-Chorus]
+茶涼了一半 心還在發燙
+各行各業的朋友 越聊越投緣
+又想打瞌睡 「砰」的一聲——
+醒來 繼續唱
+
+[Chorus]
+喔～ 一起來學 AI
+跟好友一起創作 一起開懷
+在這混沌的世界 用 AI 把心整理
+為了未來 我們一起準備
+開心的午後 有你在身邊
+沒下雨的天空 也掛著彩虹
+
+[Guitar Solo: long soaring overdriven electric guitar solo, emotional bends and vibrato, accordion pads underneath, drums build up]
+（吉他 solo — 八小節，越飆越高）
+
+[Bridge: soft, accordion and voice]
+不管你是教授 還是在找方向
+不管頭髮多少 年紀有多長
+把聲音交給 AI 把夢交給明天
+我們在這裡 互相學習 一起長大
+
+[Final Chorus: key change up, full band, gang vocals]
+喔～ 一起來學 AI
+跟好友一起創作 一起開懷
+在這混沌的世界 用 AI 把心整理
+為了未來 我們一起準備
+開心的午後 有你在身邊
+崇明十一街的天空 掛著彩虹
+
+[Outro: accordion solo, last guitar note rings out]
+十月三號 開心的午後
+我們 還會再相逢`;
+
+const box=document.getElementById('lyricsBox');
+const parts=LYRICS.split(/\n(?=\[(?:Pre-Chorus|Chorus|Verse 2|Guitar Solo|Bridge|Final|Outro))/);
+const half=Math.ceil(parts.length/2);
+[parts.slice(0,4),parts.slice(4)].forEach(group=>{
+  const pre=document.createElement('div');pre.className='lyrics';
+  pre.innerHTML=group.join('\n').replace(/[<>&]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]))
+    .replace(/\[([^\]]+)\]\n?/g,'<span class="tag">$1</span>');
+  box.appendChild(pre);
+});
+document.getElementById('sLyrics').textContent=LYRICS;
+
+/* ---------- element chips ---------- */
+const ELEMENTS=[
+ ['開頭：10/3 KR 養生廚房','十月三號 風和日麗的下午／台南東區 崇明十一街的路／KR 養生廚房 推開那扇門'],
+ ['學習 AI 的知識','說話就是程式 不用背語法／喔～ 一起來學 AI'],
+ ['跟好友一起創作','跟好友一起創作 一起開懷'],
+ ['一起開心地玩 AI','喔～ 一起來學 AI／跟好友一起創作 一起開懷'],
+ ['不分年紀、不分資歷','不分年紀 也不分資歷／這個午後 我們都是學生'],
+ ['看到三個禿頭','抬頭一看 三顆禿頭閃閃亮／像三盞燈 照亮整間教室'],
+ ['充滿創作的元素','滿桌創作的元素 在發光'],
+ ['為未來做準備','為了未來 我們一起準備'],
+ ['混沌世界用 AI 整理','在這混沌的世界 用 AI 把心整理'],
+ ['認識 AI 的可能性','認識 AI 更多的可能／像一扇窗 慢慢打開'],
+ ['有趣好玩的課程','有趣又好玩 笑聲沒停過'],
+ ['開心的午後','開心的午後 有你在身邊'],
+ ['吹冷氣喝茶','吹著冷氣 一杯茶慢慢喝'],
+ ['各行各業的好朋友','各行各業的朋友 越聊越投緣'],
+ ['沒下雨卻有彩虹','沒下雨的天空 也掛著彩虹'],
+ ['想睡時非洲鼓「砰」','陽光斜斜照 眼皮慢慢重／頭越點越低 夢就要靠岸／忽然非洲鼓 「砰」的一聲——'],
+];
+const chips=document.getElementById('chips'),peek=document.getElementById('peek');
+ELEMENTS.forEach(([k,v],i)=>{
+  const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=k;b.setAttribute('aria-pressed','false');
+  b.onclick=()=>{chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+    peek.innerHTML='<small>對應歌詞</small>'+v.split('／').join('<br>');
+    if(k.includes('砰'))boom();};
+  chips.appendChild(b);
+});
+
+/* ---------- drum ---------- */
+let ac;
+function boom(){
+  try{
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();
+    o.type='sine';o.frequency.setValueAtTime(190,t);o.frequency.exponentialRampToValueAtTime(48,t+.35);
+    g.gain.setValueAtTime(1,t);g.gain.exponentialRampToValueAtTime(.001,t+.6);
+    o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.6);
+    const len=ac.sampleRate*.08,buf=ac.createBuffer(1,len,ac.sampleRate),d=buf.getChannelData(0);
+    for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*(1-i/len);
+    const n=ac.createBufferSource(),ng=ac.createGain();n.buffer=buf;ng.gain.value=.5;n.connect(ng).connect(ac.destination);n.start(t);
+  }catch(e){}
+  document.body.classList.remove('boom');void document.body.offsetWidth;document.body.classList.add('boom');
+}
+document.getElementById('drum').onclick=boom;
+
+/* ---------- tabs ---------- */
+const tabs=[...document.querySelectorAll('.tab')];
+function sel(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});t.focus()}
+tabs.forEach((t,i)=>{t.onclick=()=>sel(t);t.onkeydown=e=>{if(e.key==='ArrowRight')sel(tabs[(i+1)%3]);if(e.key==='ArrowLeft')sel(tabs[(i+2)%3])}});
+
+/* ---------- copy ---------- */
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{
+  const txt=document.getElementById(b.dataset.copy).textContent;
+  try{await navigator.clipboard.writeText(txt)}catch(e){const ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}
+  b.textContent='已複製 ✓';b.classList.add('done');setTimeout(()=>{b.textContent='複製';b.classList.remove('done')},1600);
+});
+
+/* ---------- Q&A ----------
+   ▼ 串接資料庫：把下面 QA_API 填成你的 API 網址即可（留空 = 只存在訪客自己的瀏覽器）
+   你的 API 需要支援三件事（JSON 格式）：
+     GET  {QA_API}            → 回傳問題陣列 [{id,name,topic,text,ts,votes}, ...]   ts 為毫秒時間戳
+     POST {QA_API}            → 送出 {name,topic,text}，新增一則問題（時間由伺服器記錄）
+     POST {QA_API}/vote       → 送出 {id, delta}，delta 為 1（我也想問）或 -1（取消）
+*/
+const QA_API='';
+const KEY='kr1003-questions',VK='kr1003-votes';
+let Q=[],V=JSON.parse(localStorage.getItem(VK)||'{}'),sortHot=false;
+const SAMPLES=[
+ {id:'s1',name:'現場學員',topic:'AI 幻覺',text:'AI 有時候會一本正經地亂講，我要怎麼判斷它說的是真的？',ts:Date.parse('2026-10-03T14:20:00+08:00'),votes:3},
+ {id:'s2',name:'待業中的小陳',topic:'工作被 AI 取代',text:'如果 AI 什麼都會，我現在學什麼才不會被取代？',ts:Date.parse('2026-10-03T14:42:00+08:00'),votes:2}];
+function save(){if(!QA_API)localStorage.setItem(KEY,JSON.stringify(Q));localStorage.setItem(VK,JSON.stringify(V))}
+const esc=s=>String(s??'').replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+const fmt=ts=>new Date(ts).toLocaleString('zh-TW',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
+const listEl=document.getElementById('qList');
+async function load(){
+  if(!QA_API){Q=JSON.parse(localStorage.getItem(KEY)||'null')||SAMPLES.slice();save();render();return}
+  try{const r=await fetch(QA_API,{cache:'no-store'});if(!r.ok)throw 0;Q=await r.json();render()}
+  catch(e){if(!Q.length)listEl.innerHTML='<div class="empty">提問暫時載入不了，請稍後重新整理。</div>'}
+}
+function render(){
+  const arr=[...Q].sort((a,b)=>sortHot?b.votes-a.votes||b.ts-a.ts:b.ts-a.ts);
+  document.getElementById('qCount').textContent=Q.length+' 個問題';
+  listEl.innerHTML=arr.length?arr.map(q=>`<article class="q"><button class="vote" data-id="${esc(q.id)}" aria-pressed="${!!V[q.id]}" aria-label="我也想問，目前 ${q.votes} 票">▲ ${q.votes}<small>我也想問</small></button>
+   <div><div class="qm"><em>${esc(q.topic)}</em>${esc(q.name||'匿名')} · ${fmt(q.ts)}</div><p>${esc(q.text)}</p></div></article>`).join('')
+   :'<div class="empty">還沒有人發問。第一個問題，留給你。</div>';
+  listEl.querySelectorAll('.vote').forEach(b=>b.onclick=async()=>{
+    const q=Q.find(x=>String(x.id)===b.dataset.id);const delta=V[q.id]?-1:1;
+    q.votes+=delta;if(delta>0)V[q.id]=1;else delete V[q.id];save();render();
+    if(QA_API){try{await fetch(QA_API+'/vote',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:q.id,delta})})}catch(e){}}
+  });
+}
+const form=document.getElementById('askForm'),qText=document.getElementById('qText'),qErr=document.getElementById('qErr'),submitBtn=form.querySelector('.submit');
+form.onsubmit=async e=>{e.preventDefault();const t=qText.value.trim();
+  if(t.length<5){qErr.textContent='請寫下至少 5 個字的問題。';qErr.style.display='block';qText.setAttribute('aria-invalid','true');qText.focus();return}
+  qErr.style.display='none';qText.removeAttribute('aria-invalid');
+  const item={name:document.getElementById('qName').value.trim(),topic:document.getElementById('qTopic').value,text:t};
+  if(QA_API){
+    submitBtn.disabled=true;submitBtn.textContent='送出中…';
+    try{const r=await fetch(QA_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(item)});if(!r.ok)throw 0;qText.value='';await load()}
+    catch(err){qErr.textContent='送出失敗，你的問題還在，請再按一次。';qErr.style.display='block'}
+    submitBtn.disabled=false;submitBtn.textContent='送出問題';
+  }else{Q.push({id:'q'+Date.now(),...item,ts:Date.now(),votes:0});save();qText.value='';render()}
+  sortHot=false;document.getElementById('sortBtn').textContent='排序：最新';render();
+};
+qText.oninput=()=>{if(qText.value.trim().length>=5){qErr.style.display='none';qText.removeAttribute('aria-invalid')}};
+document.getElementById('sortBtn').onclick=e=>{sortHot=!sortHot;e.target.textContent=sortHot?'排序：最多人想問':'排序：最新';render()};
+document.getElementById('exportBtn').onclick=()=>{
+  const txt='10.03 KR 養生廚房 AI 工作坊｜學員提問清單\n\n'+[...Q].sort((a,b)=>a.ts-b.ts).map((q,i)=>`${i+1}. [${fmt(q.ts)}]［${q.topic}］${q.name||'匿名'}（${q.votes} 票）\n   ${q.text}`).join('\n\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain;charset=utf-8'}));a.download='KR-1003-提問清單.txt';a.click();
+};
+document.querySelectorAll('.ask-link').forEach(b=>b.onclick=()=>{document.getElementById('qTopic').value=b.dataset.topic;document.getElementById('qa').scrollIntoView();setTimeout(()=>qText.focus(),400)});
+load();
+if(QA_API)setInterval(load,20000);
+</script>
+</body>
+</html>
